@@ -11,8 +11,6 @@
 
 <h2 align="center">🧑‍💻 <i>About me</i></h2>
 
----
-
 <img src="assets/astronaut.svg" width="220" align="right" alt="Astronaut floating in space">
 
 Hello there! I'm ***Shahriar Sakib***, a full-stack software engineer in Dhaka, Bangladesh. I build ads, analytics, messaging and payment features with React, TypeScript, Node.js and PostgreSQL.
@@ -27,8 +25,6 @@ Hello there! I'm ***Shahriar Sakib***, a full-stack software engineer in Dhaka, 
 <br clear="both">
 
 <h2 align="center">⚙️ <i>Technologies</i></h2>
-
----
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
@@ -65,8 +61,6 @@ Hello there! I'm ***Shahriar Sakib***, a full-stack software engineer in Dhaka, 
 
 <h2 align="center">📂 <i>Projects</i></h2>
 
----
-
 <div align="center">
 
 | Project | What it is | Links |
@@ -80,8 +74,6 @@ Hello there! I'm ***Shahriar Sakib***, a full-stack software engineer in Dhaka, 
 </div>
 
 <h2 align="center">📈 <i>Statistics</i></h2>
-
----
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sheikh-sa-kib&amp;show_icons=true&amp;bg_color=000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;ring_color=ffffff&amp;custom_title=Sakib%27s%20GitHub%20Stats" alt="GitHub stats">
